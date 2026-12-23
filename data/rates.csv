@@ -2,4 +2,3 @@ date,source_id,currency,buy_rate,sell_rate,official_rate
 2026-12-21,source_a,USD,9500,9550,1000
 2026-12-21,source_b,USD,1000,1050,1000
 2026-12-21,source_a,EUR,1050,,1050
-2026-12-22,source_a,GNF,9500,1000,1050
