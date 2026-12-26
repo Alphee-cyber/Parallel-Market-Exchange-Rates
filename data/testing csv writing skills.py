@@ -2,7 +2,7 @@ from datetime import datetime
 import csv
 
 def writedata(row):
-    with open("rates.csv", 'a', newline='') as csvfile:
+    with open("raw/rates.csv", 'a', newline='') as csvfile:
         rowwriter = csv.writer(csvfile)
         rowwriter.writerow(row)
 
@@ -42,5 +42,5 @@ current_data.append(sell)
 current_data.append(official)
 
 writedata(current_data)
-with open('rates.csv') as b:
+with open('raw/rates.csv') as b:
     print(b.read())
