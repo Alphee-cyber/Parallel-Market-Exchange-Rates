@@ -1,0 +1,17 @@
+{
+  "Latest_date": "2026-12-24",
+  "Currency": {
+    "USD": {
+      "buy_avg": null,
+      "buy_count": 0,
+      "sell_avg": 12000.0,
+      "sell_count": 3
+    },
+    "EUR": {
+      "buy_avg": 11000.0,
+      "buy_count": 2,
+      "sell_avg": 12000.0,
+      "sell_count": 2
+    }
+  }
+}

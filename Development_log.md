@@ -11,4 +11,8 @@
     while cleaning blank data fields so it doesn't just crash.
     - Developed 6 helper functions in total that allow filtering by all headers
 
- 
+## December 25, 2026
+    - Created new helper functions to find rate averages and counts
+    - Created Script that writes the latest days data to JSON.
+    - Tested for edge-cases and prevented possible future errors
+
